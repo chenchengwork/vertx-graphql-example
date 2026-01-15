@@ -15,7 +15,7 @@
     </modules>
 
     <properties>
-        <vertx.version>3.6.0</vertx.version>
+        <vertx.version>4.5.24</vertx.version>
     </properties>
 
     <!-- dependencyManagement不会向子类真的导入依赖,只是起到一个约束的作用 -->
